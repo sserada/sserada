@@ -20,6 +20,7 @@ AI / Data Engineer
 ## 🚀 Recent Projects
 
 <!-- RECENT-PROJECTS:START -->
+- [websocket-sample](https://github.com/sserada/websocket-sample) — A Svelte-FastAPI application demonstrating real-time image processing using WebSockets. (Last update: 2026-12-02)
 - [image-to-svg](https://github.com/sserada/image-to-svg) — Modern raster to vector converter powered by VTracer. Svelte + FastAPI with support for PNG/JPG, batch conversion, and  real-time tracking. (Last update: 2026-12-01)
 <!-- RECENT-PROJECTS:END -->
 
