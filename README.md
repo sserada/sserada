@@ -20,8 +20,8 @@ AI / Data Engineer
 ## 🚀 Recent Projects
 
 <!-- RECENT-PROJECTS:START -->
+- [image-to-svg](https://github.com/sserada/image-to-svg) — Modern raster to vector converter powered by VTracer. Svelte + FastAPI with support for PNG/JPG, batch conversion, and  real-time tracking. (Last update: 2026-12-09)
 - [ThesisHerald](https://github.com/sserada/ThesisHerald) — Discord bot for automated arXiv paper collection and AI-powered search. Features daily notifications, natural language queries with Claude, abstract translation, and thread-based results. Built with Python, discord.py, and Anthropic API. (Last update: 2026-12-07)
-- [image-to-svg](https://github.com/sserada/image-to-svg) — Modern raster to vector converter powered by VTracer. Svelte + FastAPI with support for PNG/JPG, batch conversion, and  real-time tracking. (Last update: 2026-12-06)
 - [websocket-sample](https://github.com/sserada/websocket-sample) — A Svelte-FastAPI application demonstrating real-time image processing using WebSockets. (Last update: 2026-12-02)
 <!-- RECENT-PROJECTS:END -->
 
